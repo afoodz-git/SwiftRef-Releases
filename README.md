@@ -74,8 +74,6 @@ Grab the latest build from the **[Releases](https://github.com/afoodz-git/SwiftR
 | Updates devlog & before/after | **Yes** | - | - |
 | Local MCP server (29 tools) | **Yes** | - | - |
 | Native drag-out to 3D/2D apps | **Yes** | Yes | - |
-| Real-time multiplayer | - | - | Yes |
-| English & Bahasa Indonesia UI | **Yes** | - | Partial |
 
 ---
 
