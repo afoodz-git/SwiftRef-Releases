@@ -1,38 +1,28 @@
 <div align="center">
 
-<img src="https://swiftref.afudz.tech/icon.png" width="96" height="96" alt="SwiftRef Logo" />
+<img src="https://swiftref.afudz.tech/icon.png" width="72" height="72" alt="SwiftRef" />
 
 # SwiftRef
 
-**Reference Board, Paint-Over Studio & 3D Production Planner**
-
-Lightweight on RAM · Works 100% offline · Opens PureRef (`.pur`) files · Previews 3D meshes & PBR folders on hover · 29 local MCP tools.
+Reference Board · Paint-Over · 3D Planner
 
 <p>
-  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/afoodz-git/SwiftRef-Releases?style=for-the-badge&label=Latest&color=18181B&labelColor=27272A" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases">
-    <img src="https://img.shields.io/github/downloads/afoodz-git/SwiftRef-Releases/total?style=for-the-badge&label=Downloads&color=18181B&labelColor=27272A" alt="Total Downloads" />
-  </a>
-  <a href="https://swiftref.afudz.tech/">
-    <img src="https://img.shields.io/badge/Website-swiftref.afudz.tech-38BDF8?style=for-the-badge&labelColor=18181B" alt="Website" />
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-18181B?style=for-the-badge&labelColor=27272A" alt="Platform" />
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/badge/Download-2563EB?style=flat&logo=github&logoColor=white" alt="Download" /></a>
+  <a href="https://swiftref.afudz.tech/"><img src="https://img.shields.io/badge/swiftref.afudz.tech-EF4444?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/afoodz-git/SwiftRef-Releases?style=flat&label=release&color=6366F1&labelColor=18181B" alt="Release" /></a>
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases"><img src="https://img.shields.io/github/downloads/afoodz-git/SwiftRef-Releases/total?style=flat&label=downloads&color=10B981&labelColor=18181B" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Win_%7C_Mac-0EA5E9?style=flat" alt="Platform" />
 </p>
 
-<p>
-  <a href="#download"><strong>Download</strong></a> ·
-  <a href="#comparison">Comparison</a> ·
-  <a href="#key-features">Key Features</a> ·
+<sub>
+  <a href="#download">Download</a> ·
+  <a href="#key-features">Features</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#essential-shortcuts">Shortcuts</a> ·
   <a href="#installation-notes">Install</a>
-</p>
+</sub>
 
-<br />
-
-<img src="https://swiftref.afudz.tech/shots/populated-canvas.webp" width="100%" alt="SwiftRef Reference Board" />
+<img src="https://swiftref.afudz.tech/shots/populated-canvas.webp" width="100%" alt="SwiftRef" />
 
 </div>
 
