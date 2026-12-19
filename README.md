@@ -55,49 +55,7 @@ Grab the latest build from the **[Releases](https://github.com/afoodz-git/SwiftR
 ## Comparison
 
 | Feature | SwiftRef | PureRef | Miro / Milanote |
-| :--- | :---: | :---: | :---: |
-| Offline & local-first | **Yes** | Yes | Cloud |
-| Native desktop app | **Rust + Tauri** | C++ | Browser |
-| Opens & exports `.pur` | **Yes** | Yes | - |
-| Single-file project container | **`.sref`** | `.pur` | - |
-| Always on top / click-through | **Yes** | Yes | - |
-| Stylus paint-over & arrows | **Yes** | - | Basic |
-| Zone boxes & breakdown sync | **Yes** | - | - |
-| Artist check (value / silhouette) | **Yes** | Grayscale | - |
-| Guides & palette extraction | **Yes** | - | - |
-| Local video & frame stepping | **Yes** | - | Upload |
-| YouTube / Vimeo / Pinterest embeds | **Yes** | - | Yes |
-| 3D mesh & PBR folder viewer | **Yes** | - | - |
-| 3D production planner | **Yes** | - | - |
-| Trim sheets & material layers | **Yes** | - | - |
-| AI Board Composer | **BYOK** | - | Paid |
-| Updates devlog & before/after | **Yes** | - | - |
-| Local MCP server (29 tools) | **Yes** | - | - |
-| Native drag-out to 3D/2D apps | **Yes** | Yes | - |
-| Real-time multiplayer | - | - | Yes |
-| English & Bahasa Indonesia UI | **Yes** | - | Partial |
-
---- | :---: | :---: | :---: |
-| **100% Offline & Local-First** | ✅ | ✅ | ❌ Cloud |
-| **Lightweight RAM / Native App** | ✅ Rust + Tauri | ✅ C++ | ❌ Browser |
-| **Opens & Exports `.pur` (PureRef)** | ✅ | ✅ | ❌ |
-| **Single-File Project Container** | ✅ `.sref` | ✅ `.pur` | ❌ |
-| **Always on Top / Transparent / Click-Through** | ✅ | ✅ | ❌ |
-| **Stylus Paint-Over & Callout Arrows** | ✅ | ❌ | ⚠️ Basic |
-| **Studio Zone Boxes + 2-Way Breakdown Sync** | ✅ | ❌ | ❌ |
-| **Real-Time Artist Check (Value / Silhouette / Squint)** | ✅ | ⚠️ Grayscale only | ❌ |
-| **Composition Guides & Palette Extraction** | ✅ | ❌ | ❌ |
-| **Local Video Streaming & Frame Stepping** | ✅ | ❌ | ⚠️ Upload |
-| **YouTube / Vimeo / Pinterest Video Embeds** | ✅ | ❌ | ✅ |
-| **3D Mesh & PBR Folder Hover Viewer** | ✅ | ❌ | ❌ |
-| **3D Production Planner (UE5 / Unity / Blender)** | ✅ | ❌ | ❌ |
-| **Trim Sheets & Material Layer Tracking** | ✅ | ❌ | ❌ |
-| **AI Board Composer (Gemini Vision)** | ✅ BYOK | ❌ | ⚠️ Paid AI |
-| **Devlog / Updates Timeline + Before/After Slider** | ✅ | ❌ | ❌ |
-| **Local MCP Server (29 AI Agent Tools)** | ✅ | ❌ | ❌ |
-| **Native Drag-Out to Blender / UE5 / Photoshop** | ✅ Win32 OLE | ✅ | ❌ |
-| **Real-Time Multiplayer Collaboration** | ❌ | ❌ | ✅ |
-| **Bilingual UI (English / Bahasa Indonesia)** | ✅ | ❌ | ⚠️ Partial |
+| :
 
 ---
 
