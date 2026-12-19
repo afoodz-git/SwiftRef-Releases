@@ -55,7 +55,27 @@ Grab the latest build from the **[Releases](https://github.com/afoodz-git/SwiftR
 ## Comparison
 
 | Feature | SwiftRef | PureRef | Miro / Milanote |
-| :
+| :--- | :---: | :---: | :---: |
+| Offline & local-first | **Yes** | Yes | Cloud |
+| Native desktop app | **Rust + Tauri** | C++ | Browser |
+| Opens & exports `.pur` | **Yes** | Yes | - |
+| Single-file project container | **`.sref`** | `.pur` | - |
+| Always on top / click-through | **Yes** | Yes | - |
+| Stylus paint-over & arrows | **Yes** | - | Basic |
+| Zone boxes & breakdown sync | **Yes** | - | - |
+| Artist check (value / silhouette) | **Yes** | Grayscale | - |
+| Guides & palette extraction | **Yes** | - | - |
+| Local video & frame stepping | **Yes** | - | Upload |
+| YouTube / Vimeo / Pinterest embeds | **Yes** | - | Yes |
+| 3D mesh & PBR folder viewer | **Yes** | - | - |
+| 3D production planner | **Yes** | - | - |
+| Trim sheets & material layers | **Yes** | - | - |
+| AI Board Composer | **BYOK** | - | Paid |
+| Updates devlog & before/after | **Yes** | - | - |
+| Local MCP server (29 tools) | **Yes** | - | - |
+| Native drag-out to 3D/2D apps | **Yes** | Yes | - |
+| Real-time multiplayer | - | - | Yes |
+| English & Bahasa Indonesia UI | **Yes** | - | Partial |
 
 ---
 
