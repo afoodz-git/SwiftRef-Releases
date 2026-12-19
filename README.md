@@ -45,8 +45,9 @@ Grab the latest build from the **[Releases](https://github.com/afoodz-git/SwiftR
 | Platform | Package | Notes |
 | :--- | :--- | :--- |
 | **Windows (Installer)** | `SwiftRef_<version>_x64_en-US.msi` | Recommended. Registers `.sref` / `.rforge` file associations. |
+| **Windows (Setup)** | `SwiftRef_<version>_x64-setup.exe` | Classic NSIS installer. Supports per-user install. |
 | **Windows (Portable)** | `SwiftRef_<version>_x64-portable.zip` | No install required. Unzip and run `SwiftRef.exe`. |
-| **macOS (Apple Silicon)** | `SwiftRef_<version>_aarch64.dmg` | For M1 to M4 Macs *(included on releases with macOS enabled)*. |
+| **macOS (Universal)** | `SwiftRef_<version>_universal.dmg` | Single installer for both Apple Silicon (M1 to M4) and Intel Macs. |
 
 > Public release binaries only. Learn more at **[swiftref.afudz.tech](https://swiftref.afudz.tech/)**.
 
