@@ -7,11 +7,11 @@
 Reference Board · Paint-Over · 3D Planner
 
 <p>
-  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/badge/Download-2563EB?style=flat&logo=github&logoColor=white" alt="Download" /></a>
-  <a href="https://swiftref.afudz.tech/"><img src="https://img.shields.io/badge/swiftref.afudz.tech-EF4444?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/afoodz-git/SwiftRef-Releases?style=flat&label=release&color=6366F1&labelColor=18181B" alt="Release" /></a>
-  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases"><img src="https://img.shields.io/github/downloads/afoodz-git/SwiftRef-Releases/total?style=flat&label=downloads&color=10B981&labelColor=18181B" alt="Downloads" /></a>
-  <img src="https://img.shields.io/badge/Win_%7C_Mac-0EA5E9?style=flat" alt="Platform" />
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/badge/Download-2563EB?style=flat&logo=github&logoColor=white" height="26" alt="Download" /></a>
+  <a href="https://swiftref.afudz.tech/"><img src="https://img.shields.io/badge/swiftref.afudz.tech-EF4444?style=flat&logo=googlechrome&logoColor=white" height="26" alt="Website" /></a>
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/afoodz-git/SwiftRef-Releases?style=flat&label=release&color=6366F1&labelColor=18181B" height="26" alt="Release" /></a>
+  <a href="https://github.com/afoodz-git/SwiftRef-Releases/releases"><img src="https://img.shields.io/github/downloads/afoodz-git/SwiftRef-Releases/total?style=flat&label=downloads&color=10B981&labelColor=18181B" height="26" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/Win_%7C_Mac-0EA5E9?style=flat" height="26" alt="Platform" />
 </p>
 
 <sub>
